@@ -1,0 +1,17 @@
+{
+	"servers": {
+		"postgres": {
+			"command": "uv",
+			"args": [
+				"run",
+				"postgres-mcp",
+				"--access-mode=unrestricted"
+			],
+			"env": {
+				"DATABASE_URI": "postgresql://agentic:Anurag2004@localhost:5432/blog"
+			},
+			"type": "stdio"
+		}
+	},
+	"inputs": []
+}

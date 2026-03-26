@@ -1,0 +1,13 @@
+fastapi
+langchain
+langgraph
+langchain_groq
+langchain_core
+langchain_community
+uvicorn
+watchdog
+langgraph-cli[inmem]
+python-dotenv
+langchain-mcp-adapters
+mcp
+uvicorn[standard]
